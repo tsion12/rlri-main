@@ -4,6 +4,9 @@ import { getTranslator } from "@/lib/i18n/translate";
 import { mainGallerySrc } from "@/lib/main-gallery";
 import { mainEmails } from "@/lib/main-routes";
 
+/** 2026 volunteer handbook (public PDF). */
+const HANDBOOK_HREF = "/assets/volunteer/rlri-volunteer-handbook-2026.pdf";
+
 type Props = { locale: Locale };
 
 // "Thank you all volunteers!" — student volunteer in an RLRI team shirt.
@@ -117,6 +120,39 @@ export async function MainVolunteerPage({ locale }: Props) {
                 <p className="mt-3 text-[15px] leading-relaxed text-zinc-600 dark:text-zinc-400">{card.body}</p>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      <section
+        className="relative border-b border-zinc-200/80 bg-white py-14 dark:border-zinc-800 dark:bg-zinc-950 sm:py-16 lg:py-20"
+        aria-labelledby="volunteer-handbook-heading"
+      >
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="max-w-2xl">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.28em] text-teal-700 dark:text-teal-400">
+              {t("pages.volunteer.handbookEyebrow")}
+            </p>
+            <h2
+              id="volunteer-handbook-heading"
+              className="mt-3 font-serif text-3xl font-semibold tracking-tight text-zinc-900 sm:text-4xl dark:text-zinc-50"
+            >
+              {t("pages.volunteer.handbookTitle")}
+            </h2>
+            <p className="mt-4 text-[17px] leading-relaxed text-zinc-600 dark:text-zinc-400">
+              {t("pages.volunteer.handbookBody")}
+            </p>
+            <a
+              href={HANDBOOK_HREF}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-8 inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-teal-700 px-8 text-sm font-bold uppercase tracking-[0.14em] text-white shadow-lg shadow-teal-950/20 transition hover:-translate-y-0.5 hover:bg-teal-600"
+            >
+              {t("pages.volunteer.handbookCta")}
+              <svg className="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
+                <path d="M7 17 17 7M9 7h8v8" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </a>
           </div>
         </div>
       </section>

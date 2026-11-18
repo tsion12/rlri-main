@@ -702,6 +702,11 @@ export const fr = {
         "Jeune bénévole portant un chandail d'équipe de l'Institut de recherche Real Life et un cordon Canada",
       applyImageAlt:
         "L'équipe de l'IRRL remet un prix à un membre de la communauté sous la tente de la Ville d'Iqaluit",
+      handbookEyebrow: "Édition 2026",
+      handbookTitle: "Guide du bénévole",
+      handbookBody:
+        "Votre guide complet du bénévolat à l'IRRL : nos rôles, nos attentes et nos politiques.",
+      handbookCta: "Ouvrir le guide",
     },
     ethicalAi: {
       title: "Masterclass IA éthique",

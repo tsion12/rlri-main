@@ -697,6 +697,11 @@ export const en = {
         "Student volunteer in a Real Life Research Institute team shirt wearing a Canada lanyard",
       applyImageAlt:
         "RLRI team presenting an award to a community member under the City of Iqaluit tent",
+      handbookEyebrow: "2026 edition",
+      handbookTitle: "Volunteer Handbook",
+      handbookBody:
+        "Your complete guide to volunteering with RLRI: our roles, expectations, and policies.",
+      handbookCta: "Open the handbook",
     },
     ethicalAi: {
       title: "Ethical AI Masterclass",
