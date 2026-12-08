@@ -73,6 +73,11 @@ export const fr = {
         ctaMasterclass: "Masterclass IA éthique",
       },
     },
+    heroAnnouncement: {
+      eyebrow: "Inscriptions ouvertes",
+      detail: "18–19 déc. 2026 · En ligne et à Iqaluit",
+      cta: "S'inscrire",
+    },
     whoWeAre: {
       eyebrow: "Qui nous sommes",
       title: "Bienvenue à l'Institut de recherche Real Life!",
@@ -407,6 +412,7 @@ export const fr = {
       step3Body:
         "Suivez les annonces ici, faites du bénévolat pour les célébrations estivales ou contactez l'équipe pour collaborer.",
       learnMore: "En savoir plus",
+      register: "S'inscrire",
       viewPhotos: "Voir les photos",
       ctaEyebrow: "S'impliquer",
       ctaTitle: "Rejoignez-nous à Iqaluit",
@@ -421,6 +427,7 @@ export const fr = {
         volunteer: "Bénévolat",
         multiculturalism: "Multiculturalisme",
         sport: "Sport",
+        holiday: "Temps des Fêtes",
         ethicalAi: "IA éthique",
       },
       reports: {
@@ -492,6 +499,14 @@ export const fr = {
         },
       },
       items: {
+        abhChristmasDialogue: {
+          title: "Dialogue de Noël ABH 2026",
+          summary:
+            "Un rassemblement des fêtes Arrivée, Appartenance et Foyer (ABH) qui réunit des membres de la communauté pour réfléchir à l'appartenance, partager leurs expériences et célébrer la diversité qui enrichit le Canada, et le Nunavut en particulier. Le dialogue est suivi d'un jeu-questionnaire dynamique sur Noël et l'ABH : les participants ayant obtenu les meilleurs scores sont inscrits à un tirage au sort pour gagner un panier-cadeau surprise du Père Noël, composé de gourmandises festives et de friandises de Noël. Financé par le gouvernement du Canada.",
+          when: "18 décembre 2026, de 10 h 00 à 12 h 00 (en ligne) · 19 décembre 2026, de 13 h 00 à 15 h 00 (en personne)",
+          where: "En ligne et à l'Hôtel Aqsarniit, Iqaluit, Nunavut",
+          program: "Arrivée, Appartenance et Foyer · Dialogue communautaire",
+        },
         ethicalAiMasterclass: {
           title: "Masterclass IA éthique",
           summary:

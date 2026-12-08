@@ -55,3 +55,28 @@ export const MAIN_HERO_SLIDES: MainHeroSlide[] = MAIN_HERO_IMAGE_FILES.map((file
 }));
 
 export const MAIN_HERO_INTERVAL_MS = 2800;
+
+export type MainHeroAnnouncement = {
+  /** ISO day; the floating announcement hides itself once this day has passed. */
+  endDate: string;
+  eyebrowKey: TranslationKey;
+  titleKey: TranslationKey;
+  detailKey: TranslationKey;
+  ctaLabelKey: TranslationKey;
+  /** External registration URL; the card always opens it in a new tab. */
+  ctaHref: string;
+};
+
+/**
+ * Inviting "floating" promo shown over the hero while a timely event is open.
+ * Reuses the event's own title key so the name stays in step with the events page.
+ */
+export const MAIN_HERO_ANNOUNCEMENT: MainHeroAnnouncement = {
+  // In-person day at Aqsarniit Hotel — last day the promo is relevant.
+  endDate: "2026-12-19",
+  eyebrowKey: "home.heroAnnouncement.eyebrow",
+  titleKey: "pages.events.items.abhChristmasDialogue.title",
+  detailKey: "home.heroAnnouncement.detail",
+  ctaLabelKey: "home.heroAnnouncement.cta",
+  ctaHref: "https://forms.cloud.microsoft/r/P3VC0rbWM2",
+};

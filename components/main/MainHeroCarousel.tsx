@@ -1,12 +1,13 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useId, useState } from "react";
+import { useEffect, useId, useState, useSyncExternalStore } from "react";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "@/components/main/i18n/LocaleProvider";
 import { MainLink } from "@/components/main/MainLink";
 import { useAutoplayIndex } from "@/components/main/useAutoplayIndex";
 import {
+  MAIN_HERO_ANNOUNCEMENT,
   MAIN_HERO_INTERVAL_MS,
   MAIN_HERO_SLIDES,
   type MainHeroSlideCta,
@@ -53,10 +54,70 @@ function HeroCta({ cta, variant }: { cta: MainHeroSlideCta; variant: "primary" |
   );
 }
 
+/** Local ISO day, so the promo flips off at local midnight after the event. */
+function isoToday() {
+  const now = new Date();
+  return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(
+    now.getDate(),
+  ).padStart(2, "0")}`;
+}
+
+const subscribeNoop = () => () => {};
+
+/**
+ * Whether the hero announcement is still within its window. Read via
+ * useSyncExternalStore so the server renders it hidden and the client reveals
+ * it after hydration — no "now"-based hydration mismatch, no setState-in-effect.
+ */
+function useAnnouncementVisible() {
+  return useSyncExternalStore(
+    subscribeNoop,
+    () => isoToday() <= MAIN_HERO_ANNOUNCEMENT.endDate,
+    () => false,
+  );
+}
+
+function HeroAnnouncement({ className }: { className?: string }) {
+  const t = useTranslations();
+  return (
+    <div
+      className={`pointer-events-auto w-full max-w-xs rounded-2xl border border-white/15 bg-zinc-950/55 p-5 text-white shadow-[0_24px_55px_-24px_rgba(0,0,0,0.7)] ring-1 ring-white/10 backdrop-blur-xl ${
+        className ?? ""
+      }`}
+    >
+      <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-teal-100">
+        <span className="relative flex size-2" aria-hidden>
+          <span className="absolute inline-flex size-full animate-ping rounded-full bg-teal-300/70 motion-reduce:animate-none" />
+          <span className="relative inline-flex size-2 rounded-full bg-teal-300" />
+        </span>
+        {t(MAIN_HERO_ANNOUNCEMENT.eyebrowKey)}
+      </p>
+      <p className="mt-3 font-serif text-xl font-semibold leading-snug text-white">
+        {t(MAIN_HERO_ANNOUNCEMENT.titleKey)}
+      </p>
+      <p className="mt-1.5 text-sm leading-relaxed text-white/80">
+        {t(MAIN_HERO_ANNOUNCEMENT.detailKey)}
+      </p>
+      <a
+        href={MAIN_HERO_ANNOUNCEMENT.ctaHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="group mt-4 inline-flex min-h-10 items-center justify-center gap-2 rounded-full bg-white px-5 text-sm font-semibold text-teal-800 shadow-sm transition hover:-translate-y-0.5 hover:bg-teal-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 focus-visible:ring-offset-2 focus-visible:ring-offset-teal-950"
+      >
+        {t(MAIN_HERO_ANNOUNCEMENT.ctaLabelKey)}
+        <span className="transition-transform group-hover:translate-x-0.5" aria-hidden>
+          →
+        </span>
+      </a>
+    </div>
+  );
+}
+
 export function MainHeroCarousel() {
   const t = useTranslations();
   const carouselId = useId();
   const [reduceMotion, setReduceMotion] = useState(false);
+  const showAnnouncement = useAnnouncementVisible();
   const slideCount = MAIN_HERO_SLIDES.length;
   const { index: activeIndex, generation, goTo } = useAutoplayIndex(slideCount, MAIN_HERO_INTERVAL_MS);
 
@@ -153,9 +214,25 @@ export function MainHeroCarousel() {
                 <HeroCta cta={activeSlide.secondaryCta} variant="secondary" />
               ) : null}
             </div>
+
+            {/* Compact inline placement for small screens (desktop uses the
+                floating card positioned in the hero's open right-hand space). */}
+            {showAnnouncement ? (
+              <div className="hero-content-in mt-10 lg:hidden" style={{ animationDelay: "400ms" }}>
+                <HeroAnnouncement className="max-w-sm" />
+              </div>
+            ) : null}
           </div>
         </div>
       </div>
+
+      {showAnnouncement ? (
+        <div className="pointer-events-none absolute inset-x-0 top-32 z-20 hidden justify-end px-6 lg:flex lg:px-8">
+          <div className="home-float-slow home-fade-up">
+            <HeroAnnouncement />
+          </div>
+        </div>
+      ) : null}
 
       <div className="absolute inset-x-0 bottom-0 z-10 flex flex-col items-center gap-5 px-4 pb-8 sm:pb-10">
         {slideCount > 1 && (

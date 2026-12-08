@@ -22,6 +22,11 @@ export type MainInstituteEvent = {
   programKey: TranslationKey;
   tagKeys: TranslationKey[];
   href?: string;
+  /**
+   * External registration URL (opens in a new tab). Renders a primary
+   * "Register" button on the card, separate from the `href` "Learn more" link.
+   */
+  registerHref?: string;
 };
 
 /** The Unity Run keeps its own headline slot in the past-events section. */
@@ -40,6 +45,23 @@ export const MAIN_PAST_GATHERING: MainInstituteEvent = {
 
 /** Every dated RLRI program, newest end date last. Split by `getMainInstituteEvents`. */
 export const MAIN_INSTITUTE_EVENTS: MainInstituteEvent[] = [
+  {
+    id: "abh-christmas-dialogue-2026",
+    // In-person day at Aqsarniit Hotel — the last day a visitor can still attend.
+    endDate: "2026-12-19",
+    // Scenic golden-hour winter view of Iqaluit (the event's host city) — a
+    // seasonal, place-true image rather than a designed placeholder.
+    image: "Iqaluit winter sunset.jpeg",
+    titleKey: "pages.events.items.abhChristmasDialogue.title",
+    summaryKey: "pages.events.items.abhChristmasDialogue.summary",
+    whenKey: "pages.events.items.abhChristmasDialogue.when",
+    whereKey: "pages.events.items.abhChristmasDialogue.where",
+    programKey: "pages.events.items.abhChristmasDialogue.program",
+    tagKeys: ["pages.events.tags.holiday", "pages.events.tags.community"],
+    // Public Microsoft Form (anyone can respond); submissions email a branded
+    // confirmation from contact@reallifeinstitute.org via Power Automate.
+    registerHref: "https://forms.cloud.microsoft/r/P3VC0rbWM2",
+  },
   // Ethical AI Masterclass is unpublished for now.
   // {
   //   id: "ethical-ai-masterclass",
@@ -57,9 +79,9 @@ export const MAIN_INSTITUTE_EVENTS: MainInstituteEvent[] = [
   {
     id: "arctic-security-conference-2027",
     endDate: "2027-03-13",
-    // Conference has not happened yet — show a designed placeholder, not a photo.
+    // Real photo from an Arctic-security roundtable in Iqaluit (group in front
+    // of the city-map mural) — authentic to the program.
     image: "Rethinking Arctic Security from Iqaluit-conference.jpeg",
-    placeholder: true,
     titleKey: "pages.events.items.arcticConference.title",
     summaryKey: "pages.events.items.arcticConference.summary",
     whenKey: "pages.events.items.arcticConference.when",
@@ -178,6 +200,7 @@ export const MULTICULTURALISM_GALLERY_IMAGES = MULTICULTURALISM_GALLERY_FILES.ma
  * multiculturalism, the Love & Unity Run, community soccer, and Canada Day.
  */
 const EVENTS_HERO_FILES = [
+  "Iqaluit winter sunset.jpeg", // seasonal lead — golden-hour winter Iqaluit (ABH Christmas Dialogue)
   "Multiculturalism Day 1.jpeg", // Multiculturalism Day table with flags
   "WhatsApp Image 2025-08-23 at 19.07.55 (1).jpeg", // stretching exercises, up close
   "RUNNING-14.jpg", // lady running

@@ -77,6 +77,11 @@ export const iu = {
         ctaMasterclass: "Ethical AI Masterclass",
       },
     },
+    heroAnnouncement: {
+      eyebrow: "Now registering",
+      detail: "Dec 18–19, 2026 · Online & Iqaluit",
+      cta: "Register",
+    },
     whoWeAre: {
       eyebrow: "Who we are",
       title: "Welcome to Real Life Research Institute!",
@@ -411,6 +416,7 @@ export const iu = {
       step3Body:
         "Follow announcements here, volunteer for summer celebrations, or reach out to collaborate on research and programming.",
       learnMore: "Learn more",
+      register: "Register",
       viewPhotos: "View photos",
       ctaEyebrow: "Get involved",
       ctaTitle: "Join us in Iqaluit",
@@ -425,6 +431,7 @@ export const iu = {
         volunteer: "Volunteer",
         multiculturalism: "Multiculturalism",
         sport: "Sport",
+        holiday: "Holiday",
         ethicalAi: "Ethical AI",
       },
       reports: {
@@ -496,6 +503,15 @@ export const iu = {
         },
       },
       items: {
+        // IU translation pending — English kept per this file's convention.
+        abhChristmasDialogue: {
+          title: "ABH 2026 Christmas Dialogue",
+          summary:
+            "An Arrival, Belonging & Home (ABH) holiday gathering where community members reflect on belonging, share experiences, and celebrate the diversity that enriches Canada — and Nunavut in particular. The dialogue is followed by a lively Christmas & ABH Trivia Challenge: participants with the highest scores are entered into a draw to win a Santa Surprise Gift Hamper of festive treats and holiday goodies. Funded by the Government of Canada.",
+          when: "December 18, 2026, 10:00 AM – 12:00 PM (online) · December 19, 2026, 1:00 – 3:00 PM (in person)",
+          where: "Online & Aqsarniit Hotel, Iqaluit, Nunavut",
+          program: "Arrival, Belonging & Home · Community Dialogue",
+        },
         ethicalAiMasterclass: {
           title: "Ethical AI Masterclass",
           summary:

@@ -97,18 +97,32 @@ function EventCard({
             </span>
           ))}
         </div>
-        {event.href ? (
-          <div className="mt-5">
-            <MainLink
-              href={event.href}
-              className={`inline-flex min-h-10 items-center justify-center rounded-lg font-semibold transition ${
-                featured
-                  ? "bg-teal-700 px-6 text-sm text-white hover:bg-teal-600"
-                  : "border border-zinc-200 bg-white px-4 text-xs text-zinc-800 hover:border-teal-700/40 hover:text-teal-800 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100"
-              }`}
-            >
-              {t("pages.events.learnMore")}
-            </MainLink>
+        {event.registerHref || event.href ? (
+          <div className="mt-5 flex flex-wrap gap-3">
+            {event.registerHref ? (
+              <MainLink
+                href={event.registerHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`inline-flex min-h-10 items-center justify-center rounded-lg bg-teal-700 font-semibold text-white transition hover:bg-teal-600 ${
+                  featured ? "px-6 text-sm" : "px-4 text-xs"
+                }`}
+              >
+                {t("pages.events.register")}
+              </MainLink>
+            ) : null}
+            {event.href ? (
+              <MainLink
+                href={event.href}
+                className={`inline-flex min-h-10 items-center justify-center rounded-lg font-semibold transition ${
+                  featured && !event.registerHref
+                    ? "bg-teal-700 px-6 text-sm text-white hover:bg-teal-600"
+                    : "border border-zinc-200 bg-white px-4 text-xs text-zinc-800 hover:border-teal-700/40 hover:text-teal-800 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100"
+                }`}
+              >
+                {t("pages.events.learnMore")}
+              </MainLink>
+            ) : null}
           </div>
         ) : null}
       </div>
