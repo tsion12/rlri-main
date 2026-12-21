@@ -1,7 +1,7 @@
 /** Local team portraits used when blog author overrides omit `avatar`. */
 const AUTHOR_PHOTO_BY_NAME: Record<string, string> = {
   "chris begealawuh": "/assets/Team/Dr-Chris-Begealawuh-1.webp",
-  "ernest lequimboh": "/assets/Team/Ernest-Lequimboh.webp",
+  "ernest lequimboh": "/assets/Team/Ernest-Lequimboh-2026.webp",
   "achai": "/assets/Team/Achai.webp",
   "achai kuol deng": "/assets/Team/Achai.webp",
   "richard a nyiawung": "/assets/Team/Rechard.webp",

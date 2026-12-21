@@ -47,7 +47,7 @@ export const CANADIAN_BOARD_MEMBERS: BoardMember[] = [
     id: "ernest-lequimboh",
     name: "Ernest Lequimboh",
     roleKey: "policyAdvisor",
-    photo: "/assets/board/Ernest-Lequimboh.webp",
+    photo: "/assets/board/Ernest-Lequimboh-2026.webp",
   },
   {
     id: "kyleigh-rosset",

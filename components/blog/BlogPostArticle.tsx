@@ -117,7 +117,7 @@ const ERNEST_LEQUIMBOH_AUTHOR: AuthorProfile = {
   name: "Ernest Lequimboh",
   role: "Author",
   linkedin: "https://www.linkedin.com/in/ernest-lequimboh-3ba6b786/",
-  avatar: "/assets/Team/Ernest-Lequimboh.webp",
+  avatar: "/assets/Team/Ernest-Lequimboh-2026.webp",
   bio: "Ernest Lequimboh is an Award-Winning Author of 10 Investments You Must Make Before 40 and a Senior Policy Advisor at the Real Life Research Institute (RLRI), where he contributes to research and policy work at the intersection of artificial intelligence, governance, and inclusive public leadership. He brings experience in policy analysis and legislative modernization, a researcher with an academic foundation in Women and Gender Studies, Law, and Public Policy, alongside advanced studies in artificial intelligence and DevOps. His forthcoming paper critically examines AI Governance Capacity.",
 };
 
