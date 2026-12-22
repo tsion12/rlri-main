@@ -72,8 +72,8 @@ export type MainHeroAnnouncement = {
  * Reuses the event's own title key so the name stays in step with the events page.
  */
 export const MAIN_HERO_ANNOUNCEMENT: MainHeroAnnouncement = {
-  // In-person day at Aqsarniit Hotel — last day the promo is relevant.
-  endDate: "2026-12-19",
+  // In-person day in Iqaluit — last day the promo is relevant.
+  endDate: "2027-01-09",
   eyebrowKey: "home.heroAnnouncement.eyebrow",
   titleKey: "pages.events.items.abhChristmasDialogue.title",
   detailKey: "home.heroAnnouncement.detail",

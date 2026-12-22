@@ -79,7 +79,7 @@ export const iu = {
     },
     heroAnnouncement: {
       eyebrow: "Now registering",
-      detail: "Dec 18–19, 2026 · Online & Iqaluit",
+      detail: "Jan 8–9, 2027 · Online & Iqaluit",
       cta: "Register",
     },
     whoWeAre: {
@@ -505,11 +505,11 @@ export const iu = {
       items: {
         // IU translation pending — English kept per this file's convention.
         abhChristmasDialogue: {
-          title: "ABH 2026 Christmas Dialogue",
+          title: "ABH Winter Dialogue 2027",
           summary:
-            "An Arrival, Belonging & Home (ABH) holiday gathering where community members reflect on belonging, share experiences, and celebrate the diversity that enriches Canada — and Nunavut in particular. The dialogue is followed by a lively Christmas & ABH Trivia Challenge: participants with the highest scores are entered into a draw to win a Santa Surprise Gift Hamper of festive treats and holiday goodies. Funded by the Government of Canada.",
-          when: "December 18, 2026, 10:00 AM – 12:00 PM (online) · December 19, 2026, 1:00 – 3:00 PM (in person)",
-          where: "Online & Aqsarniit Hotel, Iqaluit, Nunavut",
+            "An Arrival, Belonging & Home (ABH) winter gathering where community members reflect on belonging, share experiences, and celebrate the diversity that enriches Canada — and Nunavut in particular. After the online dialogue on January 8, test what you know in the online ABH Winter Quiz, with 10 winners and $400 in prizes. Everyone is welcome. Funded by the Government of Canada.",
+          when: "January 8, 2027, 10:00 AM – 12:00 PM ET, and quiz 4:00 – 5:00 PM ET (online) · January 9, 2027, 1:00 – 3:00 PM ET (in person)",
+          where: "Online & Iqaluit, Nunavut (venue to be confirmed)",
           program: "Arrival, Belonging & Home · Community Dialogue",
         },
         ethicalAiMasterclass: {
