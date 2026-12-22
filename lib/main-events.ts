@@ -46,9 +46,9 @@ export const MAIN_PAST_GATHERING: MainInstituteEvent = {
 /** Every dated RLRI program, newest end date last. Split by `getMainInstituteEvents`. */
 export const MAIN_INSTITUTE_EVENTS: MainInstituteEvent[] = [
   {
-    id: "abh-christmas-dialogue-2026",
-    // In-person day at Aqsarniit Hotel — the last day a visitor can still attend.
-    endDate: "2026-12-19",
+    id: "abh-winter-dialogue-2027",
+    // In-person day in Iqaluit — the last day a visitor can still attend.
+    endDate: "2027-01-09",
     // Scenic golden-hour winter view of Iqaluit (the event's host city) — a
     // seasonal, place-true image rather than a designed placeholder.
     image: "Iqaluit winter sunset.jpeg",
@@ -57,7 +57,7 @@ export const MAIN_INSTITUTE_EVENTS: MainInstituteEvent[] = [
     whenKey: "pages.events.items.abhChristmasDialogue.when",
     whereKey: "pages.events.items.abhChristmasDialogue.where",
     programKey: "pages.events.items.abhChristmasDialogue.program",
-    tagKeys: ["pages.events.tags.holiday", "pages.events.tags.community"],
+    tagKeys: ["pages.events.tags.community"],
     // Public Microsoft Form (anyone can respond); submissions email a branded
     // confirmation from contact@reallifeinstitute.org via Power Automate.
     registerHref: "https://forms.cloud.microsoft/r/P3VC0rbWM2",
@@ -200,7 +200,7 @@ export const MULTICULTURALISM_GALLERY_IMAGES = MULTICULTURALISM_GALLERY_FILES.ma
  * multiculturalism, the Love & Unity Run, community soccer, and Canada Day.
  */
 const EVENTS_HERO_FILES = [
-  "Iqaluit winter sunset.jpeg", // seasonal lead — golden-hour winter Iqaluit (ABH Christmas Dialogue)
+  "Iqaluit winter sunset.jpeg", // seasonal lead — golden-hour winter Iqaluit (ABH Winter Dialogue)
   "Multiculturalism Day 1.jpeg", // Multiculturalism Day table with flags
   "WhatsApp Image 2025-08-23 at 19.07.55 (1).jpeg", // stretching exercises, up close
   "RUNNING-14.jpg", // lady running
